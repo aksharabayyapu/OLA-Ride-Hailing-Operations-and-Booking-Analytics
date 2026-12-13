@@ -4,7 +4,7 @@
 
 ## 📌 Project Overview
 
-This project focuses on analyzing OLA ride-booking data using PostgreSQL to uncover meaningful insights into booking performance, customer behaviour, driver performance, ride cancellations and revenue trends.
+This project focuses on analyzing OLA ride-booking data using SQL to uncover meaningful insights into booking performance, customer behaviour, driver performance, ride cancellations and revenue trends.
 
 The objective is to transform raw ride-booking data into actionable business insights using SQL queries, aggregations and analytical techniques.
 
