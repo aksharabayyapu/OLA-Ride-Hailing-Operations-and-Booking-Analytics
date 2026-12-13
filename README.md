@@ -87,19 +87,6 @@ The dataset contains ride-level booking information, including:
 - Data analysis and KPI calculations
 - PostgreSQL numeric casting
 
-## 📁 Repository Structure
-
-```text
-OLA-Data-Analysis-with-SQL/
-│
-├── OLA SQL Project.sql
-├── Ola Ride.csv
-├── Ola Ride SQL Project.pdf
-├── Ola Ride SQL Project.pptx
-├── Ola Ride SQL.docx
-├── project story.pdf
-└── README.md
-```
 
 ## ⚙️ How to Run the Project
 
