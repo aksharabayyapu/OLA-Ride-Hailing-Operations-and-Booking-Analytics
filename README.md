@@ -138,9 +138,6 @@ OLA-Data-Analysis-with-SQL/
 - Create advanced SQL views and stored procedures.
 - Build automated reporting for business KPIs.
 
-## 📚 Project Reference
-
-Tutorial: [GeeksforGeeks – OLA Data Analysis with SQL](https://www.geeksforgeeks.org/sql/ola-data-analysis-with-sql/)
 
 ## 👩‍💻 Author
 
